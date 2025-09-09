@@ -1,5 +1,15 @@
 ## Hi there 👋
+我的主要兴趣爱好就是编程。除此之外还常阅读、打游戏（Minecraft、SuperCell系列游戏、跳舞的线）、刷B站什么的。
+略略了解嵌入式、Java和Python程序设计。
+“项目”经历：RISC-V CPU设计与FPGA实现
+[https://github.com/Guotao20050521/RISC-V-CPU-design-and-implement-on-FPGA]()
+* 基于开源软核picorv32设计RISC-V处理器，支持RV32I指令集。
+* 完成从C语言固件编写到FPGA部署的全流程开发，驱动外设实现交互功能。
+* 成功烧录至Lattice的ice40up5k开发板上，能实时观察状态。
+* 熟练使用yosys、GTKWave等EDA工具。
 
+![WechatIMG396](https://img2024.cnblogs.com/blog/3700355/202509/3700355-20250909204827449-1718084450.jpg)
+![截屏2025-09-09 20.50](https://img2024.cnblogs.com/blog/3700355/202509/3700355-20250909205220769-1092425502.png =1332x478)
 <!--
 **Guotao20050521/Guotao20050521** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
